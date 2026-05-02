@@ -7,6 +7,62 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="app-container">
+      <!-- Sidebar Navigation -->
+      <nav class="sidebar">
+        <div class="sidebar-header">
+          <h2>DSA Visualizer</h2>
+        </div>
+        <ul class="nav-list">
+          <li class="nav-item active" data-page="freq-counter-page">
+            Frequency Counter
+          </li>
+          <li class="nav-item" data-page="about-page">About</li>
+        </ul>
+      </nav>
+
+      <!-- Main Content Area -->
+      <main class="content-area">
+        <!-- Page 1: Frequency Counter -->
+        <div id="freq-counter-page" class="view-page">
+          <div class="card">
+            <h2>Letter Frequency Counter</h2>
+            <p class="description">
+              Count how many times each character appears in a string.
+            </p>
+
+            <div class="input-group">
+              <input
+                type="text"
+                id="freq-input"
+                placeholder="Type a word (e.g., banana)..."
+              />
+              <button id="freq-btn">Calculate</button>
+            </div>
+
+            <div class="output-group">
+              <label>Resulting Object:</label>
+              <textarea
+                id="freq-output"
+                readonly
+                placeholder="Results will appear here..."
+              ></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about-page" class="view-page hidden">
+          <div class="card">
+            <h2>About This Project</h2>
+            <p>
+              This is a custom dashboard built to visualize basic Data
+              Structures and Algorithms logic.
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
     <script src="script.js"></script>
   </body>
 </html>
